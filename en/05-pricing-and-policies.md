@@ -14,7 +14,7 @@ Before paying, check where you will receive the result. A Premium access period,
 | **SpyGrabs Premium · 12 months** | **3,290 ⭐** | **34 USDT** | Full Premium access for 12 months. |
 | **[Full channel export / Channel or forum migration](03-forums-and-channel-migration.md)** | **1,190 ⭐** | **13 USDT** | Bulk export to bot chat (up to 999 posts per run / range) or direct migration to your own private channel or topic group + 30 days Premium bonus per plan terms. |
 
-> *Exact live totals and regional currency options are always shown clearly inside [@spygrabsplus_bot](https://t.me/spygrabsplus_bot) on the confirmation screen before payment. For Russian Ruble (RUB) pricing, student discounts (−15%) and the RUB 650 upgrade credit, see the [Russian pricing guide](../ru/05-pricing-and-policies.md).*
+> *Exact live totals and regional currency options are always shown clearly inside [@spygrabsplus_bot](https://t.me/spygrabsplus_bot) on the confirmation screen before payment. For Russian Ruble (RUB) pricing, student rates (from RUB 299/mo), the RUB 650 upgrade credit and the 30-day Infinity plan, see the [Russian pricing guide](../ru/05-pricing-and-policies.md).*
 
 [Section 7.2 of the user agreement dated 16 October 2026](https://spygrabs.pro/terms.html#payments) states clearly that **there are no automatic renewals or hidden recurring charges**. Every purchase is one-time only; extending access requires a new payment by you.
 
@@ -29,7 +29,7 @@ Always check the currency, amount and order summary on the confirmation screen b
 
 1. Contact [support](https://t.me/phangan_ilnaz) or use the email in the [contact directory](https://spygrabs.pro/seller-details.html) promptly. For digital purchases inside Telegram, [section 6.2.1 of Telegram's bot rules](https://telegram.org/tos/bot-developers) provides for the `/paysupport` command in the seller's bot.
 2. Privately provide the date, amount, currency, payment or order ID, expected result and actual outcome. Ask how to verify your Telegram ID if needed. Say whether you want a fix, a repeat job or a refund. Never send login codes, passwords, full card details or other people's conversations.
-3. Keep a copy and ask for acknowledgment. [Section 7.5 of the agreement](https://spygrabs.pro/terms.html#payments) specifies 24 hours from payment. [Section 9.9 of the public offer](https://spygrabs.pro/public-offer.pdf#page=7) does not state that deadline. If more than a day has passed, still submit your request.
+3. Keep a copy and ask for acknowledgment. Submitting your request within **24 hours** of payment is recommended ([agreement § 7.5](https://spygrabs.pro/terms.html#payments)), though valid requests are also reviewed afterwards under [section 9 of the public offer](https://spygrabs.pro/public-offer.pdf#page=6) and applicable consumer law.
 
 [Section 9 of the public offer dated 15 October 2026](https://spygrabs.pro/public-offer.pdf#page=6) describes a voluntary guarantee. The service will consider a full refund request if all three conditions apply.
 

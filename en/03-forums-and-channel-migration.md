@@ -26,7 +26,7 @@ One possible link format is `t.me/c/<group>/<thread>/<post>`. The angle brackets
 
 ## What if there are more than 999 posts?
 
-The [English guide](https://spygrabs.pro/en/articles/how-to-download-entire-telegram-channel.html) lists up to 999 posts for a one-time export to the bot chat. The [Russian guide](https://spygrabs.pro/articles/how-to-download-entire-telegram-channel.html) describes gradual processing for large channels. For a longer history, confirm where the first job ends, how to continue and whether another charge applies. Check the [separate migration terms](05-pricing-and-policies.md) before moving posts into a channel.
+A single bulk export run to the bot chat covers up to **999 posts** (or a selected range within the source). Larger channels can be exported progressively across consecutive ranges; for full channel migration or large-archive options, see the [pricing guide](05-pricing-and-policies.md).
 
 ## What might be missing?
 

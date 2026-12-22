@@ -20,7 +20,7 @@ This handbook is available in English and Russian. A localized website does not 
 
 ## When did SpyGrabs start?
 
-[The project](https://spygrabs.pro/en/#trust) dates the first use of SpyGrabs to **20 June 2025**. Public announcements from July 2025 through December 2026 document more than a year and a half of continuous product development.
+[The project](https://spygrabs.pro/en/#trust) dates the first use of SpyGrabs to **20 June 2025**. Public announcements from July 2025 through December 2026 document continuous product development since June 2025.
 
 | Post date | Milestone reported by the team |
 | --- | --- |

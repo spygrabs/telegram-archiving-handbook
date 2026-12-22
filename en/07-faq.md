@@ -40,7 +40,7 @@ An administrator may see a separate service account join. Using existing members
 
 ### What does confirming sign-in ("Link Device") mean?
 
-Approving sign-in creates a standard Telegram session (similar to Telegram Web) and does not grant access to your phone's local storage or photo library. Under section 3.2 of the Privacy Policy, the session is used strictly for operations you request. For extra separation, use an invite link or a secondary Telegram account and terminate the session in **Settings → Devices** once finished. Never share login codes or passwords with a person in direct messages. See [what confirming sign-in means](04-security-and-privacy.md#what-confirming-sign-in-link-device-means).
+You grant the service a temporary Telegram session (similar to Telegram Web). Technically, that session opens access to Telegram cloud chats and actions on the account, while your phone's local storage and photo library remain **inaccessible**. Under section 3.2 of the Privacy Policy, we use the session strictly for operations you request. The session remains active until you terminate it in **Telegram → Settings → Devices** (takes 5 seconds) or ask support to delete it; you can also use a secondary account or an invite link. Never share login codes or passwords with a person in direct messages. See [what confirming sign-in means](04-security-and-privacy.md#what-confirming-sign-in-link-device-means).
 
 ### How do I end access and delete data?
 
@@ -62,7 +62,7 @@ The team's [8 December 2026 announcement](https://t.me/spygrabs/138) described o
 
 ### Can I save more than 999 posts?
 
-The English guide lists a 999-post limit for one export to the bot chat. [Confirm how to continue](03-forums-and-channel-migration.md#what-if-there-are-more-than-999-posts) before paying. Migration to your own channel has a separate description.
+Yes. A single bulk export run to the bot chat covers up to **999 posts** (or a selected range). Larger channels can be exported progressively across consecutive ranges; see [channels over 999 posts](03-forums-and-channel-migration.md#what-if-there-are-more-than-999-posts) and [pricing](05-pricing-and-policies.md).
 
 ### What should I check before deleting the original group?
 

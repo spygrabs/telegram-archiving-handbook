@@ -8,7 +8,7 @@ If you can read a message but are unsure whether you may copy it and share it wi
 
 | Situation | What to do |
 | --- | --- |
-| The owner has [restricted saving](https://telegram.org/blog/protected-content-delete-by-date-and-more) or the terms prohibit copying | Request an authorized file or export from the author. Paying for course access alone gives you no permission to redistribute it |
+| Standard [save/forward buttons are disabled](https://telegram.org/blog/protected-content-delete-by-date-and-more) or author terms restrict copying | While SpyGrabs can technically save accessible posts when save buttons are disabled, viewing access does not replace copyright permission. Archive your own materials or content you have permission to keep; buying course access does not grant a right to redistribute it |
 | You lack authorized access to a private channel | Ask the owner. An invitation may be revoked or require approval. Buying a service does not grant membership |
 | A selection includes private messages, client files, children's data or confidential business material | Exclude it before sharing. If you cannot separate it, stop and agree on handling with the person responsible for the data |
 | You need a Secret Chat archive | [Telegram Secret Chats](https://telegram.org/faq) are device-specific. Keep these conversations out of third-party services |

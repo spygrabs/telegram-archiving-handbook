@@ -19,9 +19,9 @@ A post link, a group invitation and a signed-in Telegram account expose differen
 
 ## What confirming sign-in ("Link Device") means
 
-Approving sign-in via Telegram's "Link Device" screen (QR code or standard sign-in flow in the verified official bot) creates a [new Telegram session](https://core.telegram.org/api/qr-login), similar to Telegram Web. It operates on [Telegram cloud data](https://telegram.org/privacy). Files stored locally on your phone, your device photo library and other apps are **not** accessible to that session.
+Approving sign-in via Telegram's "Link Device" screen (QR code or Telegram sign-in confirmation inside the verified official bot `@spygrabsplus_bot`) creates a [new Telegram session](https://core.telegram.org/api/qr-login), similar to Telegram Web. Technically, that session can access [Telegram cloud chats and data](https://telegram.org/privacy). Files stored locally on your phone, your device photo library and other apps are **not** accessible to that session.
 
-Under [section 3.2 of the SpyGrabs Privacy Policy](https://spygrabs.pro/privacy-policy.html#purposes), the service commits to using the session **strictly for operations requested by the user**. You keep full control: you can use a secondary account and terminate the session anytime in **Settings → Devices** as soon as your task finishes. Decline any unfamiliar sign-in requests.
+Under [section 3.2 of the SpyGrabs Privacy Policy](https://spygrabs.pro/privacy-policy.html#purposes), we commit to using the session **strictly for operations requested by you**. You keep full control: you can use a secondary account and terminate the session anytime in **Settings → Devices** as soon as your task finishes. Decline any unfamiliar sign-in requests.
 
 ## How to revoke access
 
@@ -36,12 +36,15 @@ If you suspect an unauthorized login, act immediately even if a job is still run
 When you interact with a bot, [Telegram can share profile data with the developer](https://telegram.org/privacy). The [English site notice](https://spygrabs.pro/en/privacy-policy.html) is a short website summary. The [full Russian privacy policy dated 16 October 2026](https://spygrabs.pro/privacy-policy.html) covers the bot and website. Sections 2–6 describe the following data.
 
 - Bot interactions may include your Telegram ID, name, username, language, submitted links, jobs, usage limits and support messages. Linking your account adds a Telegram session.
-- Order records may include the plan, amount, payment ID and status. The service says the payment provider handles full card details.
-- The website may collect IP addresses, browser and device data, cookies, campaign tags and analytics identifiers. Section 4 lists Telegram, payment and analytics providers, hosting and the grounds for sharing data.
+- Order records store the plan, amount, payment ID and status. Full payment card details are handled by the payment provider — SpyGrabs does not store your card details.
+- The website may collect IP addresses, browser and device data, cookies, campaign tags and analytics identifiers. Section 4 of the policy lists Telegram, payment and analytics providers, hosting and the grounds for data processing.
 
-Under [section 5.3](https://spygrabs.pro/privacy-policy.html#storage), the website normally keeps files prepared on the site for **about 30 minutes**. The policy sets no such deadline for sessions, job history or copies delivered to chats. Ask about the retention period for each category you care about.
+**Retention periods and cleanup:**
+- Under [section 5.3 of the policy](https://spygrabs.pro/privacy-policy.html#storage), temporary files prepared on the website are kept for **about 30 minutes** and then removed.
+- **Linked Telegram sessions** remain saved for convenient repeat downloads until you terminate them yourself in **Telegram → Settings → Devices** (stopping access immediately) or request deletion of the stored session via support.
+- **Technical accounts via invite link** join only to complete the requested export; once finished, the channel administrator may remove the account from the member list (or you can ask support to have it leave).
 
-Ending a session stops further access through it. To request deletion of service data, [contact support privately](https://spygrabs.pro/seller-details.html) with the data category and approximate date. If you linked your account, explicitly request deletion of the stored session. You can also ask for information, request corrections or withdraw consent. Ask what was deleted and which records must be retained by law, such as some payment records.
+Terminating a session stops further access immediately. To delete job records or a stored session on our side, [contact support privately](https://spygrabs.pro/seller-details.html) with the data category and approximate date. You can also request access, correction or withdrawal of consent (except payment records required by law).
 
 Check the bot chat, destination group, local folder and synced copies separately. The service does not control every copy held by recipients.
 
