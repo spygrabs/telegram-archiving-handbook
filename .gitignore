@@ -1,0 +1,31 @@
+# This repository contains the handbook and selected public test materials only.
+# Review the paths below before adding a new type of file.
+*
+!/.gitignore
+!/README.md
+!/README.ru.md
+!/LICENSE
+!/SECURITY.md
+!/CONTRIBUTING.md
+!/CHANGELOG.md
+!/PROJECT-FACTS.md
+!/PROJECT-FACTS.ru.md
+!/RESEARCH.md
+!/RESEARCH.ru.md
+!/MIGRATION-TEST.md
+!/MIGRATION-TEST.ru.md
+!/en/
+!/en/*.md
+!/ru/
+!/ru/*.md
+!/data/
+!/data/channel-items-2026-08-30.csv
+!/examples/
+!/examples/A2-1-circle.png
+!/examples/A2-2-square.png
+!/examples/B2-check.pdf
+!/examples/checks.csv
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/config.yml
+!/.github/ISSUE_TEMPLATE/handbook.yml

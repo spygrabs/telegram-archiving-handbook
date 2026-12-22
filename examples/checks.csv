@@ -1,0 +1,18 @@
+check,expected_en,expected_ru,desktop,bot_chat,migration
+topics,Two test topics A and B kept apart,Две тестовые темы A и B разделены,not tested / не проверено,not tested / не проверено,not tested / не проверено
+order-A,A1 then A2 then A3,A1 затем A2 затем A3,not tested / не проверено,not tested / не проверено,not tested / не проверено
+order-B,B1 then B2 then B3,B1 затем B2 затем B3,not tested / не проверено,not tested / не проверено,not tested / не проверено
+posts,Six distinct posts by test ID,Шесть разных постов по меткам,not tested / не проверено,not tested / не проверено,not tested / не проверено
+attachments,Three attachments in total,Всего три вложения,not tested / не проверено,not tested / не проверено,not tested / не проверено
+album,One album with circle 1 then square 2,Один альбом со снимками круга 1 и квадрата 2 по порядку,not tested / не проверено,not tested / не проверено,not tested / не проверено
+caption,A2 · Ёжик / café,A2 · Ёжик / café,not tested / не проверено,not tested / не проверено,not tested / не проверено
+document,"B2-047 · 72970 bytes · 1 page · 12,50","B2-047 · 72970 байт · 1 страница · 12,50",not tested / не проверено,not tested / не проверено,not tested / не проверено
+reply,A3 replies to A1,A3 отвечает на A1,not tested / не проверено,not tested / не проверено,not tested / не проверено
+reaction,One reaction on B1,Одна реакция на B1,not tested / не проверено,not tested / не проверено,not tested / не проверено
+external-link,B1 contains the Telegram FAQ address,В B1 указан адрес FAQ Telegram,not tested / не проверено,not tested / не проверено,not tested / не проверено
+internal-link,B3 link target recorded and accessible to intended readers,Переход из B3 проверен и доступен нужным читателям,not tested / не проверено,not tested / не проверено,not tested / не проверено
+attribution,Compare authors and timestamps with the source,Сверить авторов и время с источником,not tested / не проверено,not tested / не проверено,not tested / не проверено
+audience,Only intended readers can open the result,Только ожидаемые читатели имеют доступ,not tested / не проверено,not tested / не проверено,not tested / не проверено
+offline,Open saved local files with network disabled,Проверить локальные файлы без сети,not tested / не проверено,not tested / не проверено,not tested / не проверено
+repeat,Record duplicates and charges on an authorized repeat,Проверить дубли и списания при согласованном повторе,not tested / не проверено,not tested / не проверено,not tested / не проверено
+cleanup,Check sessions and members after completion,Проверить сеансы и участников после завершения,not tested / не проверено,not tested / не проверено,not tested / не проверено

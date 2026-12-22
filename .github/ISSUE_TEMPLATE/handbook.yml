@@ -1,0 +1,37 @@
+name: Handbook correction / Правка справочника
+description: Wording, sources or translations / Текст, источники или перевод
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public report / Публичное обсуждение**
+
+        For account, security or payment questions, [contact support privately](https://spygrabs.pro/seller-details.html). Never post codes, private links, screenshots of chats or receipts.
+
+        По вопросам доступа, безопасности и оплаты [напишите лично в поддержку](https://spygrabs.pro/seller-details.html). Не публикуйте коды, закрытые ссылки, снимки переписки и чеки.
+  - type: input
+    id: location
+    attributes:
+      label: File and heading / Файл и заголовок
+      description: Name a handbook page and section / Укажите страницу справочника и раздел
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested change / Предложение
+      description: What should change and why? / Что стоит исправить и почему?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source and date / Открытый источник и дата
+      description: For a factual correction / Для уточнения факта
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / Конфиденциальность
+      options:
+        - label: No personal or private data included / В сообщении нет личных или закрытых данных
+          required: true

@@ -1,0 +1,29 @@
+# Handbook changelog
+
+[Русский](#русский) · [Contents](README.md) · SpyGrabs team
+
+This log tracks the English and Russian handbook. For dated product announcements and usage figures, see [SpyGrabs project history](PROJECT-FACTS.md).
+
+## First edition in preparation
+
+Editorial review on 22 December 2026 UTC.
+
+- Added instructions for [offline exports](en/01-telegram-export-limits.md) and a [comparison of backup methods](en/02-backup-methods-comparison.md).
+- Distinguished [export and migration](en/03-forums-and-channel-migration.md) and added a [two-topic test with files and a worksheet](MIGRATION-TEST.md).
+- Documented [access and revocation](en/04-security-and-privacy.md), [purchase terms](en/05-pricing-and-policies.md), [limitations](en/06-limitations-when-not-to-use.md) and [private reporting](SECURITY.md).
+- Linked [project milestones](PROJECT-FACTS.md) to announcements and provided [aggregate data and calculations](RESEARCH.md).
+
+## Русский
+
+[Содержание](README.ru.md) · Команда SpyGrabs
+
+Здесь перечислены изменения английской и русской версий справочника. Объявления о функциях и данные об аудитории собраны в [истории SpyGrabs](PROJECT-FACTS.ru.md).
+
+### Подготовка первого выпуска
+
+Редакция от 22 декабря 2026 года, UTC.
+
+- Добавили [инструкцию по локальному экспорту](ru/01-telegram-export-limits.md) и [сравнение способов сохранения](ru/02-backup-methods-comparison.md).
+- Разделили [выгрузку и перенос](ru/03-forums-and-channel-migration.md), подготовили [тест на двух темах с файлами и таблицей](MIGRATION-TEST.ru.md).
+- Описали [доступ и его отзыв](ru/04-security-and-privacy.md), [условия покупки](ru/05-pricing-and-policies.md), [ограничения](ru/06-limitations-when-not-to-use.md) и [приватный канал для сообщений об инцидентах](SECURITY.md#русский).
+- Подкрепили [историю проекта](PROJECT-FACTS.ru.md) датированными источниками, приложили [сводные данные и расчёты](RESEARCH.ru.md).
