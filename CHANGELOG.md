@@ -2,7 +2,14 @@
 
 [Русский](#русский) · [Contents](README.md) · SpyGrabs team
 
-This log tracks the English and Russian handbook. For dated product announcements and usage figures, see [SpyGrabs project history](PROJECT-FACTS.md).
+This log tracks the English, Russian, Portuguese and Spanish handbook editions. For dated product announcements and usage figures, see [SpyGrabs project history](PROJECT-FACTS.md).
+
+## Edition 1.2 — Portuguese (PT-BR) & Spanish (ES) localization
+
+25 December 2026 UTC.
+
+- Added compact localized guides for Brazil ([pt/guide.md](pt/guide.md), [pt/faq-and-security.md](pt/faq-and-security.md)) and Spain/Latin America ([es/guide.md](es/guide.md), [es/faq-and-security.md](es/faq-and-security.md)) covering mobile backup without a PC, forum migration, the 697,078-item study, international pricing in Telegram Stars and USDT, and session/invite-link security.
+- Added the language switcher (`English | Русский | Português | Español`) to [README.md](README.md) and [README.ru.md](README.ru.md).
 
 ## Edition 1.1 — Clarifications & retention details
 
@@ -25,7 +32,14 @@ This log tracks the English and Russian handbook. For dated product announcement
 
 [Содержание](README.ru.md) · Команда SpyGrabs
 
-Здесь перечислены изменения английской и русской версий справочника. Объявления о функциях и данные об аудитории собраны в [истории SpyGrabs](PROJECT-FACTS.ru.md).
+Здесь перечислены изменения английской, русской, португальской и испанской версий справочника. Объявления о функциях и данные об аудитории собраны в [истории SpyGrabs](PROJECT-FACTS.ru.md).
+
+### Редакция 1.2 — Локализация на португальский (PT-BR) и испанский (ES)
+
+25 декабря 2026 года, UTC.
+
+- Добавлены компактные локализованные разделы для Бразилии ([pt/guide.md](pt/guide.md), [pt/faq-and-security.md](pt/faq-and-security.md)) и Испании/Латинской Америки ([es/guide.md](es/guide.md), [es/faq-and-security.md](es/faq-and-security.md)): резервное копирование с телефона без ПК, перенос форумов, исследование 697 078 элементов, международные тарифы в Telegram Stars и USDT и правила безопасности сеансов и инвайт-ссылок.
+- В шапку [README.md](README.md) и [README.ru.md](README.ru.md) добавлен переключатель языков (`English | Русский | Português | Español`).
 
 ### Редакция 1.1 — Уточнения по хранению сеансов и единым формулировкам
 

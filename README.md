@@ -1,6 +1,6 @@
 # How to export Telegram chats and move a channel or forum
 
-[Русский](README.ru.md) · SpyGrabs team · 22 December 2026 UTC
+English | [Русский](README.ru.md) | [Português](pt/guide.md) | [Español](es/guide.md) · SpyGrabs team · 25 December 2026 UTC
 
 For an offline copy, start with **Telegram Desktop**. For a handful of posts, try Saved Messages. If people need to read the material in another channel or group, check your permission to republish it and verify what survived the move.
 
